@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Move | IB Student Wellness</title>
+<meta name="description" content="Five-minute, no-equipment movement breaks for IB students, with a built-in timer.">
+<meta property="og:title" content="Move | IB Student Wellness">
+<meta property="og:description" content="Five-minute, no-equipment movement breaks for IB students, with a built-in timer.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ibstudentwellness.github.io/move.html">
+<meta property="og:image" content="https://ibstudentwellness.github.io/assets/img/og.jpg">
+<meta name="theme-color" content="#F2F5FF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M14 13V8a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v5' fill='none' stroke='%232B2466' stroke-width='4'/%3E%3Crect x='2' y='11' width='36' height='25' rx='6' fill='%232B2466'/%3E%3Crect x='6' y='15' width='8' height='7.5' rx='2' fill='%23FF8A3D'/%3E%3Crect x='16' y='15' width='8' height='7.5' rx='2' fill='%233AA8F2'/%3E%3Crect x='26' y='15' width='8' height='7.5' rx='2' fill='%23FFC928'/%3E%3Crect x='6' y='24.5' width='8' height='7.5' rx='2' fill='%23FF6B7A'/%3E%3Crect x='16' y='24.5' width='8' height='7.5' rx='2' fill='%232FBF83'/%3E%3Crect x='26' y='24.5' width='8' height='7.5' rx='2' fill='%23B98AF5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:wght@700;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="t-move">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14 13V8a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v5" fill="none" stroke="#2B2466" stroke-width="4"/><rect x="2" y="11" width="36" height="25" rx="6" fill="#2B2466"/><rect x="6" y="15" width="8" height="7.5" rx="2" fill="#FF8A3D"/><rect x="16" y="15" width="8" height="7.5" rx="2" fill="#3AA8F2"/><rect x="26" y="15" width="8" height="7.5" rx="2" fill="#FFC928"/><rect x="6" y="24.5" width="8" height="7.5" rx="2" fill="#FF6B7A"/><rect x="16" y="24.5" width="8" height="7.5" rx="2" fill="#2FBF83"/><rect x="26" y="24.5" width="8" height="7.5" rx="2" fill="#B98AF5"/></svg>IB Student Wellness</a>
+<button class="menu btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Main"><a href="eat.html">Eat &amp; drink</a><a href="stress.html">Stress &amp; sleep</a><a href="revision.html">Revision</a><a href="emails.html">Deadlines &amp; emails</a><a href="move.html" aria-current="page">Move</a><a href="create.html">Create</a><a class="help" href="help.html">Get help</a></nav>
+</div></header>
+<main id="main">
+<div class="banner"><div class="wrap"><div><h1>Move</h1><p>Five minutes. No kit, no gym, no changing clothes.</p></div><svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#1C1F3D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="64" cy="50" r="34" fill="#FF8A3D"/><path d="M64 16v68M30 50h68M41 25c13 14 13 36 0 50M87 25c-13 14-13 36 0 50"/><path d="M42 104h44M24 98l-6 6M104 98l6 6" /></svg></div></div>
+<div class="wrap">
+<nav class="jump" aria-label="On this page"><a href="#start">Start a routine</a><a href="#moves">See the moves</a><a href="#habit">Make it stick</a><a href="#cas">Use it for CAS</a></nav>
+<section class="part" id="start"><div class="tool" id="mover"><h2>Pick one and press start</h2><div class="btns" role="group" aria-label="Routine"><button class="btn" type="button" data-routine="r-desk" aria-pressed="false">At my desk</button><button class="btn" type="button" data-routine="r-wake" aria-pressed="false">Wake me up</button><button class="btn" type="button" data-routine="r-shake" aria-pressed="false">Shake off stress</button></div><div class="clock" role="timer">1:00</div><div aria-live="polite"><h3 id="move-name" style="font-size:1.6rem">Shoulder rolls</h3><p id="move-how"></p></div><div class="bar"><i></i></div><div class="btns"><button class="btn go" type="button">Start</button><button class="btn" type="button" id="move-skip">Skip this move</button></div><p id="move-next" style="margin:1rem 0 0"></p></div>
+<p class="after">Move in whatever way works for your body. If something hurts, stop. If you're injured or have a health condition, ask a doctor what's right for you.</p></section>
+<section class="part band tint" id="moves">
+<h2>All the moves</h2><p class="say">One minute each.</p><div class="routines"><div class="k2"><h3>At my desk</h3><p>You can stay seated for all of these.</p><ol id="r-desk"><li><b>Shoulder rolls</b><span>Slow circles, 30 seconds back and 30 seconds forward.</span></li><li><b>Neck stretch</b><span>Ear towards shoulder. Hold for 30 seconds each side. No pulling.</span></li><li><b>Seated twist</b><span>Hand on the opposite knee, turn gently. Swap sides halfway.</span></li><li><b>Wrists and hands</b><span>Circle your wrists, spread your fingers wide, make fists, repeat.</span></li><li><b>Reach up and fold</b><span>Reach tall as you breathe in, relax forwards as you breathe out.</span></li></ol></div><div class="k3"><h3>Wake me up</h3><p>Gentle, standing. Good first thing or between tasks.</p><ol id="r-wake"><li><b>March on the spot</b><span>Swing your arms. Seated works too: lift one knee at a time.</span></li><li><b>Arm circles</b><span>Small to big, 30 seconds each direction.</span></li><li><b>Sit to stand</b><span>Stand up from your chair and sit back down, slowly. Or push down through your arms and lift.</span></li><li><b>Wall push-ups</b><span>Hands on a wall, bend your elbows, push away. Closer is easier.</span></li><li><b>Side stretch</b><span>Reach one arm over your head and lean. Swap every 15 seconds.</span></li></ol></div><div class="k4"><h3>Shake off stress</h3><p>Faster. Go at your own pace.</p><ol id="r-shake"><li><b>Shake it out</b><span>Hands, arms, shoulders, legs. Look silly. It helps.</span></li><li><b>Fast feet</b><span>Quick little steps on the spot. Seated: drum your feet on the floor.</span></li><li><b>Punches</b><span>Punch the air in front of you. Breathe out each time.</span></li><li><b>Squats or arm raises</b><span>Whichever suits your body today. Keep them smooth.</span></li><li><b>Slow down</b><span>Walk around the room or sit still. Make your out-breath longer.</span></li></ol></div></div>
+</section>
+<section class="part " id="habit">
+<h2>Making it stick</h2><ul class="tiles four">
+<li class="k1"><span class="ico"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#1C1F3D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 34h36l6 34H14z" fill="#3AA8F2"/><path d="M56 42h8l6-10M24 34a14 14 0 0 1 28 0M38 20v-6"/><path d="M62 18q4-4 0-8M70 20q4-4 0-8"/></svg></span><h3>Attach it</h3><p>Do it when a focus timer ends, or while the kettle boils.</p></li>
+<li class="k3"><span class="ico"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#1C1F3D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="38" r="20" fill="#FFC928"/><circle cx="54" cy="44" r="20" fill="#3AA8F2"/><path d="M21 34v.5M33 34v.5M48 40v.5M61 40v.5" stroke-width="5"/><path d="M20 43q7 7 14 0M47 49q8 7 15 0"/></svg></span><h3>Bring someone</h3><p>A walk with a friend is movement and a catch-up in one.</p></li>
+<li class="k6"><span class="ico"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#1C1F3D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M30 58V18l34-8v40"/><path d="M30 28l34-8"/><ellipse cx="22" cy="59" rx="9" ry="7" fill="#5B3DF5"/><ellipse cx="56" cy="51" rx="9" ry="7" fill="#5B3DF5"/></svg></span><h3>Like it</h3><p>Dancing, football, skating, swimming. The best kind is the kind you'll do again.</p></li>
+<li class="k2"><span class="ico"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#1C1F3D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 70V56h16V42h16V28h16V14h16v56z" fill="#FBFCFF"/><path d="M12 34 34 12M34 12H22M34 12v12" stroke="#5B3DF5" stroke-width="5"/></svg></span><h3>Sneak it in</h3><p>Take the stairs. Take the long way to class. It all counts.</p></li>
+</ul>
+</section>
+<section class="part band ink" id="cas">
+<h2>Use it for CAS</h2><p class="say">Five minutes at your desk won't cover the activity strand, but it can start something bigger. Check your idea with your CAS coordinator first.</p><ul class="tiles three">
+<li class="k4"><span class="ico"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#1C1F3D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="38" cy="42" r="28" fill="#FF6B7A"/><circle cx="38" cy="42" r="18" fill="#FBFCFF"/><circle cx="38" cy="42" r="8" fill="#FF6B7A"/><path d="M38 42 68 12M60 10v10h10"/></svg></span><h3>Set a goal</h3><p>A routine every school day for six weeks. Track how you feel.</p></li>
+<li class="k3"><span class="ico"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#1C1F3D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 32h14l32-18v48L26 46H12z" fill="#FF8A3D"/><path d="m22 46 5 22h9l-5-20" fill="#FBFCFF"/><path d="M66 28q6 10 0 20"/></svg></span><h3>Lead it</h3><p>Run a five-minute break before a revision session or in tutor time.</p></li>
+<li class="k5"><span class="ico"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#1C1F3D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="m40 8 10 20 22 3-16 16 4 22-20-10-20 10 4-22L8 31l22-3z" fill="#FFC928"/></svg></span><h3>Learn something new</h3><p>A sport or dance style you've never tried. Record your progress.</p></li>
+</ul>
+</section>
+
+</div>
+</main>
+<footer class="foot"><div class="wrap">
+<div><strong>IB Student Wellness</strong><p>Made by a student, for students. This is an unofficial project. It is not affiliated with or endorsed by the International Baccalaureate, and it is not medical advice.</p></div>
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="help.html">Get help</a><a href="about.html">About this site</a></nav>
+</div></footer>
+<script src="main.js"></script>
+</body>
+</html>
